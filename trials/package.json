@@ -1,0 +1,18 @@
+{
+  "name": "trials",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dinero.js": "^1.9.1",
+    "pdfmake": "^0.3.16",
+    "survey-core": "^3.3.1"
+  }
+}

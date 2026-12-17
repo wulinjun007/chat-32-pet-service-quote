@@ -1,0 +1,23 @@
+{
+ "surveyCore": "3.3.1",
+ "empty": {
+  "ok": false,
+  "errors": [
+   "pet",
+   "owner",
+   "excluded",
+   "risk"
+  ]
+ },
+ "oneExcluded": {
+  "ok": false,
+  "errors": [
+   "excluded"
+  ]
+ },
+ "complete": {
+  "ok": true,
+  "errors": []
+ },
+ "consentDefault": []
+}

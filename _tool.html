@@ -1,0 +1,66 @@
+<div id="clip" class="clipapp">
+<div class="tabs" role="tablist" aria-label="透明报价夹板">
+<button role="tab" id="tb-q" aria-controls="p-q" aria-selected="true">① 报价单</button><button role="tab" id="tb-c" aria-controls="p-c" aria-selected="false" tabindex="-1">② 确认单</button><button role="tab" id="tb-t" aria-controls="p-t" aria-selected="false" tabindex="-1">③ 时间安排</button><button role="tab" id="tb-m" aria-controls="p-m" aria-selected="false" tabindex="-1">④ 纪念品</button><button role="tab" id="tb-s" aria-controls="p-s" aria-selected="false" tabindex="-1">⑤ 交付验收</button><button role="tab" id="tb-r" aria-controls="p-r" aria-selected="false" tabindex="-1">⑥ 采购评估</button><button role="tab" id="tb-a" aria-controls="p-a" aria-selected="false" tabindex="-1">对话自检</button>
+</div>
+<section class="pane" role="tabpanel" id="p-q" aria-labelledby="tb-q">
+<p class="src">先填你店里的真实价格。默认价是对话区间的中值，只是建议值。来源：用户 Grok 对话，未独立核验。</p>
+<div class="two"><div>
+<label for="q-svc">服务项目</label><select id="q-svc"></select>
+<p class="rng" id="q-rng"></p>
+<div class="row"><span class="pair"><label for="q-price">单价（元）</label><input id="q-price" type="number" min="0" step="1"></span><span class="pair"><label for="q-qty">数量</label><input id="q-qty" type="number" min="1" step="1" value="1"><span id="q-unit"></span></span></div>
+<div class="row" id="q-exrow"><label><input type="checkbox" id="q-ex"> <span id="q-exname"></span></label><label for="q-expct">加价 %</label><input id="q-expct" type="number" min="0" step="5"></div>
+<fieldset><legend>附加项目</legend><div class="tsc"><table class="adds"><thead><tr><th scope="col">项目</th><th scope="col">选用</th><th scope="col">价格（元）</th><th scope="col">强制</th><th scope="col">已含在基础价</th></tr></thead><tbody id="q-adds"></tbody></table></div></fieldset>
+<div class="row"><span class="pair"><label for="q-city">城市上浮 %</label><input id="q-city" type="number" min="0" step="5"></span><span class="pair"><label for="q-hol">节假日上浮 %</label><input id="q-hol" type="number" min="0" step="5"></span></div>
+<div class="row"><span class="pair"><label for="q-adv">宣传标价（元）</label><input id="q-adv" type="number" min="0" step="0.1"></span><span class="pair"><label for="q-warn">倍数提醒线</label><input id="q-warn" type="number" min="1" step="0.5"></span></div>
+</div><div>
+<div class="slip" id="q-out" aria-live="polite"></div>
+<ul class="aud" id="q-flags"></ul>
+</div></div>
+</section>
+<section class="pane" role="tabpanel" id="p-c" aria-labelledby="tb-c" hidden>
+<p class="src">到店时一起填。手机号只在单子上显示中间打码的版本。拍照用途默认不勾选。</p>
+<form id="c-form" class="grid" novalidate>
+<label>宠物名<input name="pet" autocomplete="off"></label><label>品种 / 体型<input name="breed" autocomplete="off"></label>
+<label>主人称呼<input name="owner" autocomplete="off"></label><label>手机号（选填）<input name="phone" inputmode="numeric" autocomplete="off"></label>
+<fieldset class="row"><legend>本次不含（至少确认 2 项）</legend><div id="c-ex"></div></fieldset>
+<fieldset class="row"><legend>告知与同意</legend>
+<label class="ck"><input type="checkbox" name="risk"> 已告知：老年、心脏病、皮肤病宠物洗护存在应激风险，发现异常会先停下并联系主人</label>
+<label class="ck"><input type="checkbox" name="photoMemo"> 同意拍服务前后照，用于纪念品</label>
+<label class="ck"><input type="checkbox" name="photoAd"> 同意照片用于门店宣传</label></fieldset>
+</form>
+<div class="row"><button class="btn" id="c-check" type="button">检查确认单</button><button class="btn ghost" id="c-print" type="button" disabled>打印确认单</button></div>
+<p class="msg" id="c-msg" aria-live="polite"></p>
+<div class="form-sheet" id="c-sheet"></div>
+</section>
+<section class="pane" role="tabpanel" id="p-t" aria-labelledby="tb-t" hidden>
+<p class="src">每段时长是建议值，按你店的实际改。中途更新那一段是给主人发照片的时间点。</p>
+<div class="row"><label for="t-start">开始时间</label><input id="t-start" type="time"></div>
+<table><thead><tr><th scope="col">环节</th><th scope="col">分钟</th><th scope="col">谁来做 / 怎么告知</th></tr></thead><tbody id="t-steps"></tbody></table>
+<ol class="tl" id="t-out"></ol>
+</section>
+<section class="pane" role="tabpanel" id="p-m" aria-labelledby="tb-m" hidden>
+<p class="src">纪念品默认都不勾选，价格由你填。主人勾了才算钱，避免「默认加购」。</p>
+<table><thead><tr><th scope="col">纪念品</th><th scope="col">要</th><th scope="col">价格（元）</th></tr></thead><tbody id="m-tab"></tbody></table>
+<p class="sum" id="m-out" aria-live="polite"></p>
+</section>
+<section class="pane" role="tabpanel" id="p-s" aria-labelledby="tb-s" hidden>
+<p class="src">交付时对照报价结算。超出报价的容差默认 10%，是建议值；超出就要主人当场签字同意。</p>
+<div class="row"><span>报价合计：<b id="s-quoted"></b> 元</span><span class="pair"><label for="s-final">实际结算（元）</label><input id="s-final" type="number" min="0" step="0.1"></span><span class="pair"><label for="s-tol">容差 %</label><input id="s-tol" type="number" min="0" step="1"></span></div>
+<div class="row"><label class="ck"><input type="checkbox" id="s-consent"> 主人已签字同意超出部分</label></div>
+<div id="s-out" aria-live="polite"></div>
+</section>
+<section class="pane" role="tabpanel" id="p-r" aria-labelledby="tb-r" hidden>
+<p class="src">要不要买一套门店报价 / 预约系统。年费默认取对话区间 700–3000 元的中值（建议值），其余三项请填你自己的数，没有就填 0。</p>
+<div class="grid">
+<label>系统年费（元）<input id="r-fee" type="number" min="0" step="50"></label>
+<label>一年能少掉的价格纠纷（次）<input id="r-avoid" type="number" min="0" step="1"></label>
+<label>每次纠纷的损失（元，退款 + 差评影响）<input id="r-cost" type="number" min="0" step="10"></label>
+<label>因透明报价多出的复购毛利（元 / 年）<input id="r-rep" type="number" min="0" step="50"></label>
+</div>
+<div id="r-out" aria-live="polite"></div>
+</section>
+<section class="pane" role="tabpanel" id="p-a" aria-labelledby="tb-a" hidden>
+<p class="src">把对话里的数字重新算一遍，并标出没有出处、不能直接引用的说法。</p>
+<ul class="aud" id="a-out"></ul>
+</section>
+</div>

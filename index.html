@@ -1,0 +1,126 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宠物服务透明报价夹板 · 对话 32：报价单、确认单、时间安排、纪念品、交付验收</title><meta name="description" content="宠物洗护与寄养门店的透明报价工具：按项目算报价并检查强制项是否进了基础价、算出是宣传标价的几倍；填写并打印服务确认单；排时间；纪念品默认不勾选；交付时对照报价结算。">
+<link rel="stylesheet" href="styles.css"></head><body>
+<div class="top"><div class="in"><span class="brand">夹板 No.32</span><nav><a href="#s01"><i>01</i>方案</a><a href="#s02"><i>02</i>AI 思维</a><a href="#s03"><i>03</i>仓库</a><a href="#s04"><i>04</i>第一性</a><a href="#tool"><i>05</i>夹板</a><a href="#s06"><i>06</i>100×</a><a href="#s07"><i>07</i>风险</a><a href="#s08"><i>08</i>模型</a><a href="#s09"><i>09</i>去 AI 味</a><a href="#verify"><i>10</i>验证</a></nav></div></div>
+<header class="hero">
+<div class="cb"><span class="clip"></span>
+<div class="hd"><span>宠物服务 · 透明报价</span><span>表 32-01</span></div>
+<h1><span class="nb">洗之前把价钱说清，</span><span class="nb">接回时一分不多</span></h1>
+<p class="lead">给宠物洗护、寄养门店用的五张单子：报价单、确认单、时间安排、纪念品、交付验收。在浏览器里填，不上传。</p>
+<ul class="cks"><li>强制收费必须写进基础价</li><li>纪念品默认不勾选</li><li>结算超出报价要主人签字</li></ul>
+<a class="btn" href="#tool">打开夹板</a> <span class="pen">来源：用户 Grok 对话，未独立核验</span></div>
+<figure class="fig"><img data-img="hero" alt="美容台上的棕色压缩板夹板，钢夹夹着一张空白方格表单，旁边有刷子、指甲剪和灰色毛巾，背后虚化着一只狗的爪子"><span class="ai">AI 生成</span><figcaption>示意：每次服务前先填一张单</figcaption></figure>
+</header>
+<main><section id="s01" class="sec"><header class="sh"><span class="sn">01</span><h2>专家 4 问，重写需求</h2></header><p class="note">原始需求（对话 32）：宠物洗护 / 寄养服务的透明报价与交接模板：费用对照表、服务确认单、时间安排、纪念品、交付验收，以及门店是否值得购买的评估。对话里的价格区间与百分比均为：来源：用户 Grok 对话，未独立核验。</p>
+<h3>专家 4 问</h3>
+<ol><li><strong>纠纷到底从哪来？</strong> 不是价格高，而是「到店才知道要另收」。所以检查规则只有一条最硬：强制收费（比如必须开结）必须写进基础价。</li><li><strong>主人在哪个时刻最需要信息？</strong> 下单前看到总价、服务中看到一张照片、接回时看到和报价对得上的账。三张单子对应这三个时刻。</li><li><strong>哪些数字能直接用？</strong> 价格区间可作为默认参考（建议值）；「隐性收费投诉占 60–90%」「超 60% 维权失败」没有样本和出处，本站只在自检里列出，不引用为事实。</li><li><strong>门店为什么愿意用？</strong> 只有在能少掉纠纷、多出复购时才值得。采购评估页让门店填自己的数，不替他们假设。</li></ol>
+<h3>重写后的需求</h3>
+<ol><li>① <strong>报价单</strong>：按项目和附加项算总价，城市、节假日上浮单独显示；标出「强制但没进基础价」的项目，以及最终价是宣传标价的几倍（提醒线 5 倍，建议值）。</li><li>② <strong>确认单</strong>：宠物、主人、不含项目至少确认 2 项、风险告知；手机号在单子上打码；拍照用途默认不勾。</li><li>③ <strong>时间安排</strong>：接待 → 服务中 → 中途更新 → 交付验收，按分钟排出时间点。</li><li>④ <strong>纪念品</strong>：前后照、爪印、证书、视频，默认不选，价格由门店填。</li><li>⑤ <strong>交付验收</strong>：结算价与报价比较，超出容差（10%，建议值）必须主人签字同意；另附采购评估与对话自检。</li></ol></section>
+<section id="s02" class="sec"><header class="sh"><span class="sn">02</span><h2>四档年薪的 AI 思维（推断）</h2></header><p>同一个「宠物服务透明报价」需求，不同段位的人怎么用 AI。全部为推断。</p>
+<div class="tw"><table><thead><tr><th>段位</th><th>怎么提需求</th><th>评估闭环</th><th>对抗检查</th><th>目标函数</th></tr></thead><tbody><tr><td>30–80 万</td><td>让 AI 写一套价目表模板</td><td>模板好看就交付</td><td>不检查强制项是否另收</td><td>交付文档</td></tr><tr><td>100–300 万</td><td>先定义「什么算隐性收费」，再让 AI 生成能自动检查的报价单</td><td>每张报价单跑一遍规则</td><td>让 AI 扮演挑剔的主人逐项质疑</td><td>纠纷次数下降</td></tr><tr><td>500 万–千万</td><td>做成门店可复制的标准流程 + 系统</td><td>跟踪复购率与差评率</td><td>假设店员不按流程走，系统能否兜住</td><td>门店留存与续费</td></tr><tr><td>上亿</td><td>推动区域性的服务明码标价规范</td><td>看行业投诉数据变化</td><td>假设平台抽成规则变化</td><td>成为行业基础设施</td></tr></tbody></table></div>
+<p>最可落地的是第二档：把「强制项必须进基础价」写成规则，让每张报价单自动检查（推断）。</p></section>
+<section id="s03" class="sec"><header class="sh"><span class="sn">03</span><h2>10 个真实仓库：评分、三分支、Top3 试跑</h2></header><p>每个仓库都在 GitHub 上查过最新提交和许可（查询时间 2026-12-17，上海时间）。microsoft/presidio 与 calcom/cal.com 搜索接口返回校验失败，没有核验到，因此不列入。评分：业务适配 40 + 协同 30 + 追踪恢复 20 + 维护许可 10，分数是本站判断。</p>
+<div class="tw repo"><table><thead><tr><th>#</th><th>仓库</th><th>最新提交</th><th>日期（上海）</th><th>★</th><th>许可</th><th>适配40</th><th>协同30</th><th>追踪20</th><th>维护10</th><th>总分</th><th>状态</th><th>可移植机制</th></tr></thead><tbody><tr><td>1</td><td><a href="https://github.com/dinerojs/dinero.js">dinerojs/dinero.js</a></td><td>76b969e</td><td>—</td><td>6822</td><td>MIT</td><td>32</td><td>22</td><td>16</td><td>10</td><td>80</td><td>实测通过</td><td>金额用整数「分」存储与计算，分配订金时余数不丢</td></tr><tr><td>2</td><td><a href="https://github.com/bpampuch/pdfmake">bpampuch/pdfmake</a></td><td>2780a50</td><td>2026-12-12 23:24</td><td>12375</td><td>MIT（LICENSE 原文；GitHub 显示 NOASSERTION）</td><td>30</td><td>24</td><td>15</td><td>10</td><td>79</td><td>实测通过</td><td>用 JSON 描述单据，生成可打印 PDF</td></tr><tr><td>3</td><td><a href="https://github.com/surveyjs/survey-library">surveyjs/survey-library</a></td><td>fd4432a</td><td>2026-12-17 18:12</td><td>4949</td><td>MIT</td><td>30</td><td>22</td><td>16</td><td>10</td><td>78</td><td>实测通过</td><td>表单用 JSON 定义，必填项与「至少选几项」写成校验规则</td></tr><tr><td>4</td><td><a href="https://github.com/docusealco/docuseal">docusealco/docuseal</a></td><td>d1e84d6</td><td>2026-12-14 17:07</td><td>19355</td><td>AGPL-3.0</td><td>26</td><td>26</td><td>14</td><td>8</td><td>74</td><td>源码或文档可见</td><td>电子签署并留存审计记录</td></tr><tr><td>5</td><td><a href="https://github.com/szimek/signature_pad">szimek/signature_pad</a></td><td>1d01111</td><td>2026-12-09 00:19</td><td>12087</td><td>MIT</td><td>28</td><td>22</td><td>12</td><td>10</td><td>72</td><td>源码或文档可见</td><td>浏览器里手写签名</td></tr><tr><td>6</td><td><a href="https://github.com/OpenSignLabs/OpenSign">OpenSignLabs/OpenSign</a></td><td>4fc3113</td><td>2026-12-14 21:04</td><td>7445</td><td>混合许可（LICENSE 写明部分目录另行授权）</td><td>24</td><td>24</td><td>14</td><td>7</td><td>69</td><td>源码或文档可见</td><td>开源电子签</td></tr><tr><td>7</td><td><a href="https://github.com/parallax/jsPDF">parallax/jsPDF</a></td><td>20d3299</td><td>2026-09-13 13:23</td><td>31317</td><td>MIT</td><td>26</td><td>20</td><td>12</td><td>10</td><td>68</td><td>源码或文档可见</td><td>前端直接生成 PDF</td></tr><tr><td>8</td><td><a href="https://github.com/alextselegidis/easyappointments">alextselegidis/easyappointments</a></td><td>b81e68d</td><td>2026-11-14 04:37</td><td>4548</td><td>GPL-3.0</td><td>26</td><td>20</td><td>14</td><td>8</td><td>68</td><td>源码或文档可见</td><td>自建预约排班</td></tr><tr><td>9</td><td><a href="https://github.com/invoiceninja/invoiceninja">invoiceninja/invoiceninja</a></td><td>40a67c4</td><td>2026-11-29 09:00</td><td>10732</td><td>Elastic License 2.0（LICENSE 原文；源码可见，非 OSI 开源）</td><td>26</td><td>20</td><td>14</td><td>5</td><td>65</td><td>源码或文档可见</td><td>报价单转发票、客户确认报价</td></tr><tr><td>10</td><td><a href="https://github.com/formbricks/formbricks">formbricks/formbricks</a></td><td>6f4473e</td><td>2026-12-17 17:42</td><td>13404</td><td>混合许可（LICENSE 写明部分目录另行授权）</td><td>20</td><td>20</td><td>12</td><td>7</td><td>59</td><td>源码或文档可见</td><td>服务后满意度回访</td></tr></tbody></table></div>
+<details class="cards"><summary>展开 10 张仓库评分卡（SVG）</summary><div class="rcg"><figure class="rc"><img loading="lazy" src="media/repos/01.svg" alt="dinerojs/dinero.js 评分卡"><figcaption>t1：1.9.1，算出小计 289.70、节假日 +50% 后 434.55、订金 / 尾款 130.37 / 304.18，与本站核心逐分一致</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/02.svg" alt="bpampuch/pdfmake 评分卡"><figcaption>t2：0.3.16，内嵌 Noto CJK 字体生成 1 页「服务确认单样张.pdf」130,823 字节；已关闭远程 URL 访问</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/03.svg" alt="surveyjs/survey-library 评分卡"><figcaption>t3：survey-core 3.3.1，空表报 4 项缺失，只勾 1 个不含项目仍报错，填全通过；同意类选项默认空</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/04.svg" alt="docusealco/docuseal 评分卡"><figcaption>AGPL-3.0，自建时注意开源义务</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/05.svg" alt="szimek/signature_pad 评分卡"><figcaption>MIT</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/06.svg" alt="OpenSignLabs/OpenSign 评分卡"><figcaption>许可见左表</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/07.svg" alt="parallax/jsPDF 评分卡"><figcaption>MIT</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/08.svg" alt="alextselegidis/easyappointments 评分卡"><figcaption>GPL-3.0</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/09.svg" alt="invoiceninja/invoiceninja 评分卡"><figcaption>Elastic License 2.0，商用前读条款</figcaption></figure><figure class="rc"><img loading="lazy" src="media/repos/10.svg" alt="formbricks/formbricks 评分卡"><figcaption>许可见左表</figcaption></figure></div></details>
+<h3>三分支流程：一次洗护服务</h3>
+<figure class="fig2"><img src="media/branches.svg" alt="三分支流程图：到店接待后进入服务，正常则按报价结算；超时 30 分钟主动告知不收等待费；发现需要加项时停下联系主人，同意才加" loading="lazy"><figcaption>正常 / 超时 / 人工退回</figcaption></figure>
+<h3>Top3 试跑</h3>
+<div class="tw"><table><thead><tr><th>仓库</th><th>做了什么</th><th>结果</th><th>状态</th></tr></thead><tbody><tr><td>dinero.js 1.9.1</td><td>trials/t1_dinero.mjs：同一张报价单用 dinero 和本站核心各算一遍</td><td>小计 289.70、节假日 +50% 合计 434.55、订金 30% / 尾款 130.37 / 304.18，两边一致；9.9 元 ×5 / ×10 = 49.50 / 99.00</td><td>实测通过</td></tr><tr><td>pdfmake 0.3.16</td><td>trials/t2_pdfmake.mjs：用 JSON 描述确认单生成 PDF，只允许读取系统字体目录</td><td>trials/out/服务确认单样张.pdf，1 页，130,823 字节，中文字体内嵌（PDF 不推送到仓库，可本地复现）</td><td>实测通过</td></tr><tr><td>survey-core 3.3.1</td><td>trials/t3_survey.mjs：确认单写成 JSON 表单，跑三种填写情况</td><td>空表报宠物名 / 主人 / 不含项目 / 风险 4 项；只勾 1 个不含项目仍报错；填全通过；同意类默认空</td><td>实测通过</td></tr></tbody></table></div>
+<p>复现命令：</p>
+<pre><code>cd trials
+npm install pdfmake@0.3.16 dinero.js@1.9.1 survey-core@3.3.1
+node t1_dinero.mjs
+node t2_pdfmake.mjs   # 需要系统有 Noto CJK 字体
+node t3_survey.mjs</code></pre>
+<h3>最值得移植的机制</h3>
+<p><strong>dinero.js 的「金额只用整数分」+ 一条硬规则「强制项必须进基础价」</strong>。前者保证报价单、确认单、结算单三处的数字逐分一致；后者把「隐性收费」从口号变成能自动报错的检查。本站核心就是这样实现的。</p></section>
+<section id="s04" class="sec"><header class="sh"><span class="sn">04</span><h2>第一性原理 7 问</h2></header><ol><li><strong>透明报价的本质？</strong> 主人在下单前就能算出接回时要付多少。</li><li><strong>什么让价格不透明？</strong> 强制项另收、上浮不说明、纪念品默认加购、结算时临时加项。</li><li><strong>最少需要几条规则？</strong> 四条：强制项进基础价；上浮单独列；附加品默认不选；超出报价要签字。</li><li><strong>为什么金额要用整数分？</strong> 0.1 + 0.2 这类浮点误差会让三张单子差一分钱，一分钱也会引发不信任。</li><li><strong>为什么中途要发照片？</strong> 洗护时主人看不到宠物，一张照片能减少焦虑，也为加项沟通留证据。</li><li><strong>门店愿意多做这些吗？</strong> 只有少掉的纠纷和多出的复购超过成本时才愿意。</li><li><strong>最小可行做法？</strong> 一张能打印的报价单 + 一张确认单，先在一家店用一个月。</li></ol>
+<p><strong>结论与行动</strong>：找一家熟悉的洗护店，用本站报价单把他们现有价目表录一遍，看有多少条会被标红；再把确认单打印出来试用两周，记录纠纷次数（推断）。</p></section>
+<section id="tool" class="sec"><header class="sh"><span class="sn">05</span><h2>工具：透明报价夹板</h2></header><p>七个标签：<strong>报价单</strong>（检查强制项、算标价倍数）、<strong>确认单</strong>（检查完整性后才能打印）、<strong>时间安排</strong>、<strong>纪念品</strong>、<strong>交付验收</strong>、<strong>采购评估</strong>、<strong>对话自检</strong>。数据只存在本机浏览器。</p>
+<div id="clip" class="clipapp">
+<div class="tabs" role="tablist" aria-label="透明报价夹板">
+<button role="tab" id="tb-q" aria-controls="p-q" aria-selected="true">① 报价单</button><button role="tab" id="tb-c" aria-controls="p-c" aria-selected="false" tabindex="-1">② 确认单</button><button role="tab" id="tb-t" aria-controls="p-t" aria-selected="false" tabindex="-1">③ 时间安排</button><button role="tab" id="tb-m" aria-controls="p-m" aria-selected="false" tabindex="-1">④ 纪念品</button><button role="tab" id="tb-s" aria-controls="p-s" aria-selected="false" tabindex="-1">⑤ 交付验收</button><button role="tab" id="tb-r" aria-controls="p-r" aria-selected="false" tabindex="-1">⑥ 采购评估</button><button role="tab" id="tb-a" aria-controls="p-a" aria-selected="false" tabindex="-1">对话自检</button>
+</div>
+<section class="pane" role="tabpanel" id="p-q" aria-labelledby="tb-q">
+<p class="src">先填你店里的真实价格。默认价是对话区间的中值，只是建议值。来源：用户 Grok 对话，未独立核验。</p>
+<div class="two"><div>
+<label for="q-svc">服务项目</label><select id="q-svc"></select>
+<p class="rng" id="q-rng"></p>
+<div class="row"><span class="pair"><label for="q-price">单价（元）</label><input id="q-price" type="number" min="0" step="1"></span><span class="pair"><label for="q-qty">数量</label><input id="q-qty" type="number" min="1" step="1" value="1"><span id="q-unit"></span></span></div>
+<div class="row" id="q-exrow"><label><input type="checkbox" id="q-ex"> <span id="q-exname"></span></label><label for="q-expct">加价 %</label><input id="q-expct" type="number" min="0" step="5"></div>
+<fieldset><legend>附加项目</legend><div class="tsc"><table class="adds"><thead><tr><th scope="col">项目</th><th scope="col">选用</th><th scope="col">价格（元）</th><th scope="col">强制</th><th scope="col">已含在基础价</th></tr></thead><tbody id="q-adds"></tbody></table></div></fieldset>
+<div class="row"><span class="pair"><label for="q-city">城市上浮 %</label><input id="q-city" type="number" min="0" step="5"></span><span class="pair"><label for="q-hol">节假日上浮 %</label><input id="q-hol" type="number" min="0" step="5"></span></div>
+<div class="row"><span class="pair"><label for="q-adv">宣传标价（元）</label><input id="q-adv" type="number" min="0" step="0.1"></span><span class="pair"><label for="q-warn">倍数提醒线</label><input id="q-warn" type="number" min="1" step="0.5"></span></div>
+</div><div>
+<div class="slip" id="q-out" aria-live="polite"></div>
+<ul class="aud" id="q-flags"></ul>
+</div></div>
+</section>
+<section class="pane" role="tabpanel" id="p-c" aria-labelledby="tb-c" hidden>
+<p class="src">到店时一起填。手机号只在单子上显示中间打码的版本。拍照用途默认不勾选。</p>
+<form id="c-form" class="grid" novalidate>
+<label>宠物名<input name="pet" autocomplete="off"></label><label>品种 / 体型<input name="breed" autocomplete="off"></label>
+<label>主人称呼<input name="owner" autocomplete="off"></label><label>手机号（选填）<input name="phone" inputmode="numeric" autocomplete="off"></label>
+<fieldset class="row"><legend>本次不含（至少确认 2 项）</legend><div id="c-ex"></div></fieldset>
+<fieldset class="row"><legend>告知与同意</legend>
+<label class="ck"><input type="checkbox" name="risk"> 已告知：老年、心脏病、皮肤病宠物洗护存在应激风险，发现异常会先停下并联系主人</label>
+<label class="ck"><input type="checkbox" name="photoMemo"> 同意拍服务前后照，用于纪念品</label>
+<label class="ck"><input type="checkbox" name="photoAd"> 同意照片用于门店宣传</label></fieldset>
+</form>
+<div class="row"><button class="btn" id="c-check" type="button">检查确认单</button><button class="btn ghost" id="c-print" type="button" disabled>打印确认单</button></div>
+<p class="msg" id="c-msg" aria-live="polite"></p>
+<div class="form-sheet" id="c-sheet"></div>
+</section>
+<section class="pane" role="tabpanel" id="p-t" aria-labelledby="tb-t" hidden>
+<p class="src">每段时长是建议值，按你店的实际改。中途更新那一段是给主人发照片的时间点。</p>
+<div class="row"><label for="t-start">开始时间</label><input id="t-start" type="time"></div>
+<table><thead><tr><th scope="col">环节</th><th scope="col">分钟</th><th scope="col">谁来做 / 怎么告知</th></tr></thead><tbody id="t-steps"></tbody></table>
+<ol class="tl" id="t-out"></ol>
+</section>
+<section class="pane" role="tabpanel" id="p-m" aria-labelledby="tb-m" hidden>
+<p class="src">纪念品默认都不勾选，价格由你填。主人勾了才算钱，避免「默认加购」。</p>
+<table><thead><tr><th scope="col">纪念品</th><th scope="col">要</th><th scope="col">价格（元）</th></tr></thead><tbody id="m-tab"></tbody></table>
+<p class="sum" id="m-out" aria-live="polite"></p>
+</section>
+<section class="pane" role="tabpanel" id="p-s" aria-labelledby="tb-s" hidden>
+<p class="src">交付时对照报价结算。超出报价的容差默认 10%，是建议值；超出就要主人当场签字同意。</p>
+<div class="row"><span>报价合计：<b id="s-quoted"></b> 元</span><span class="pair"><label for="s-final">实际结算（元）</label><input id="s-final" type="number" min="0" step="0.1"></span><span class="pair"><label for="s-tol">容差 %</label><input id="s-tol" type="number" min="0" step="1"></span></div>
+<div class="row"><label class="ck"><input type="checkbox" id="s-consent"> 主人已签字同意超出部分</label></div>
+<div id="s-out" aria-live="polite"></div>
+</section>
+<section class="pane" role="tabpanel" id="p-r" aria-labelledby="tb-r" hidden>
+<p class="src">要不要买一套门店报价 / 预约系统。年费默认取对话区间 700–3000 元的中值（建议值），其余三项请填你自己的数，没有就填 0。</p>
+<div class="grid">
+<label>系统年费（元）<input id="r-fee" type="number" min="0" step="50"></label>
+<label>一年能少掉的价格纠纷（次）<input id="r-avoid" type="number" min="0" step="1"></label>
+<label>每次纠纷的损失（元，退款 + 差评影响）<input id="r-cost" type="number" min="0" step="10"></label>
+<label>因透明报价多出的复购毛利（元 / 年）<input id="r-rep" type="number" min="0" step="50"></label>
+</div>
+<div id="r-out" aria-live="polite"></div>
+</section>
+<section class="pane" role="tabpanel" id="p-a" aria-labelledby="tb-a" hidden>
+<p class="src">把对话里的数字重新算一遍，并标出没有出处、不能直接引用的说法。</p>
+<ul class="aud" id="a-out"></ul>
+</section>
+</div>
+<figure class="fig2"><img data-img="handover" alt="店内柜台上，一只白色长毛小狗坐在宠物包里，旁边是一张爪印卡片和装着照片的牛皮纸信封，一只手正在空白表单上书写，背后是商品货架" loading="lazy"><span class="ai">AI 生成</span><figcaption>示意：交付时一起给主人的纪念品和验收单</figcaption></figure></section>
+<section id="s06" class="sec"><header class="sh"><span class="sn">06</span><h2>100 倍放大（只分析，不改代码）</h2></header><p>假设从一家店放大到 100 家店使用（推断场景）：</p>
+<div class="tw"><table><thead><tr><th>环节</th><th>现在</th><th>放大后会坏在哪</th><th>需要的改变</th></tr></thead><tbody><tr><td>价格</td><td>门店手填</td><td>同一连锁不同店价格不一</td><td>总部价目表 + 门店上浮范围</td></tr><tr><td>规则</td><td>四条写死</td><td>各地对明码标价要求不同</td><td>规则可配置，并标注依据</td></tr><tr><td>数据</td><td>只在浏览器</td><td>换设备丢失、无法统计</td><td>需要账号和后端（又带来隐私责任）</td></tr><tr><td>手机号</td><td>打码显示</td><td>门店要联系主人</td><td>号码只存店内系统，单据永远打码</td></tr><tr><td>照片</td><td>默认不授权</td><td>宣传素材不足</td><td>单独授权、可撤回</td></tr><tr><td>结算</td><td>容差 10%</td><td>大型犬、长时寄养波动大</td><td>按项目设置容差</td></tr><tr><td>评估</td><td>门店自填</td><td>高估收益</td><td>上线后用真实纠纷数回填</td></tr></tbody></table></div>
+<p>结论：放大后最大的问题是数据从「客户本机」变成「门店系统」，隐私与授权要先设计（推断）。</p></section>
+<section id="s07" class="sec"><header class="sh"><span class="sn">07</span><h2>对照 HMI 主线的 20 项风险</h2></header><div class="tw"><table><thead><tr><th>#</th><th>风险</th><th>表现</th><th>对 HMI 主线的影响</th><th>对策</th></tr></thead><tbody><tr><td>1</td><td>时间被吃掉</td><td>为门店定制</td><td>挤占 HMI 作品集</td><td>只做模板，不接定制</td></tr><tr><td>2</td><td>主线偏移</td><td>变成门店 SaaS 创业</td><td>转型叙事分散</td><td>当作服务设计案例</td></tr><tr><td>3</td><td>价格误用</td><td>把对话区间当市场价</td><td>误导门店定价</td><td>全部标建议值并要求门店改</td></tr><tr><td>4</td><td>未证实统计</td><td>引用 60–90% 投诉占比</td><td>被质疑</td><td>只在自检中列出</td></tr><tr><td>5</td><td>附件缺失</td><td>PDF 7 页拿不到</td><td>无法比对原模板</td><td>说明并以本站为准</td></tr><tr><td>6</td><td>个人信息</td><td>确认单含手机号</td><td>泄露风险</td><td>打码显示，不上传</td></tr><tr><td>7</td><td>照片授权</td><td>默认用于宣传</td><td>侵权投诉</td><td>默认不勾</td></tr><tr><td>8</td><td>动物安全</td><td>老年 / 病宠洗护</td><td>意外纠纷</td><td>风险告知必填</td></tr><tr><td>9</td><td>法律口径</td><td>把模板当合同</td><td>法律效力不足</td><td>提示不构成法律意见</td></tr><tr><td>10</td><td>浮点误差</td><td>金额差一分</td><td>不信任</td><td>整数分计算</td></tr><tr><td>11</td><td>加项沟通</td><td>临时加价</td><td>纠纷</td><td>停下联系、签字同意</td></tr><tr><td>12</td><td>超时</td><td>主人久等</td><td>差评</td><td>主动告知，不收等待费</td></tr><tr><td>13</td><td>门店不用</td><td>流程嫌麻烦</td><td>工具闲置</td><td>只保留五张单</td></tr><tr><td>14</td><td>采购评估偏乐观</td><td>门店高估收益</td><td>买了不划算</td><td>默认填 0，自己填</td></tr><tr><td>15</td><td>许可风险</td><td>复制 AGPL 代码</td><td>开源义务</td><td>只借鉴机制</td></tr><tr><td>16</td><td>Elastic 许可</td><td>invoiceninja 商用限制</td><td>违规</td><td>标注许可</td></tr><tr><td>17</td><td>打印兼容</td><td>不同浏览器打印样式</td><td>单据变形</td><td>打印只输出单据本身</td></tr><tr><td>18</td><td>移动端</td><td>门店用手机填</td><td>表格挤压</td><td>窄屏单列</td></tr><tr><td>19</td><td>面试表述</td><td>说成做过宠物门店项目</td><td>被追问数据</td><td>如实说是服务设计练习</td></tr><tr><td>20</td><td>作品集关联</td><td>与座舱 HMI 距离远</td><td>讲不出关联</td><td>提炼「关键时刻信息透明」与费用提示的交互方法（推断）</td></tr></tbody></table></div></section>
+<section id="s08" class="sec"><header class="sh"><span class="sn">08</span><h2>思维模型</h2></header><div class="tw"><table><thead><tr><th>#</th><th>模型</th><th>在这里怎么用</th></tr></thead><tbody><tr><td>1</td><td>锚定效应</td><td>9.9 元引流价成为主人的心理锚点</td></tr><tr><td>2</td><td>损失厌恶</td><td>到店被加价的痛大于省下的钱</td></tr><tr><td>3</td><td>默认效应</td><td>纪念品默认不勾，避免默认加购</td></tr><tr><td>4</td><td>峰终定律</td><td>接回宠物那一刻的账单决定评价</td></tr><tr><td>5</td><td>信息不对称</td><td>主人看不到洗护过程</td></tr><tr><td>6</td><td>承诺一致</td><td>确认单签字后双方按单执行</td></tr><tr><td>7</td><td>检查清单</td><td>确认单就是到店检查清单</td></tr><tr><td>8</td><td>预先验尸</td><td>假设这单会被投诉，最可能因为什么</td></tr><tr><td>9</td><td>约束条件</td><td>强制项进基础价是一条硬约束</td></tr><tr><td>10</td><td>单一事实来源</td><td>报价、确认、结算用同一份数据</td></tr><tr><td>11</td><td>整数化</td><td>金额只用分，避免误差</td></tr><tr><td>12</td><td>容差</td><td>结算允许小幅波动，超出要签字</td></tr><tr><td>13</td><td>透明溢价</td><td>价格清楚的店可能复购更多（推断）</td></tr><tr><td>14</td><td>帕累托</td><td>少数强制项造成多数纠纷（推断）</td></tr><tr><td>15</td><td>机会成本</td><td>门店填单时间 vs 少掉的纠纷</td></tr><tr><td>16</td><td>二阶效应</td><td>明码标价后低价引流失效</td></tr><tr><td>17</td><td>最小可行</td><td>先两张单，一家店，一个月</td></tr><tr><td>18</td><td>反脆弱</td><td>每次纠纷都改进一次模板</td></tr><tr><td>19</td><td>双边市场</td><td>主人与门店都要觉得公平</td></tr><tr><td>20</td><td>第一性原理</td><td>回到「下单前就能算出总价」</td></tr></tbody></table></div>
+<h3>额外</h3>
+<ul><li><strong>陌生人账单测试</strong>：把报价单给一个没来过店的人看，他能算出总价就合格。</li><li><strong>倍数提醒</strong>：最终价与宣传价的倍数是最直观的「是否在引流」指标，本站提醒线 5 倍为建议值。</li></ul></section>
+<section id="s09" class="sec"><header class="sh"><span class="sn">09</span><h2>5 轮去 AI 味</h2></header><p>每轮先找一个真实问题，再改，再验证。完整记录在 <code>iterations/ROUND_LOG.md</code>。</p>
+<p>每轮先找一个真实问题，再改，再验证。</p>
+<div class=tw><table><tr><td>轮</td><td>发现的问题</td><td>改法</td><td>验证</td></tr></table></div>
+<div class=tw><table><tr><td>1</td><td>首屏标题在「说 / 清」中间断行，「把价钱说清」被拆成两半</td><td>前后两个分句各自不拆行</td><td>重新截图确认</td></tr></table></div>
+<div class=tw><table><tr><td>2</td><td>390px 手机截图里「附加项目」表格超出白色面板右边，边框被切掉；「强制」标签掉到下一行</td><td>表格外加横向滚动容器；窄屏隐藏「对话区间」小字、缩窄价格框；标签不换行</td><td>重新截图确认，且页面无横向溢出</td></tr></table></div>
+<div class=tw><table><tr><td>3</td><td>确认单里的勾选框跑到文字上方（通用的 .grid label 纵向排列规则压过了勾选项），看不出哪个框对应哪句话</td><td>勾选项单独设为横向排列</td><td>重新截图确认</td></tr></table></div>
+<div class=tw><table><tr><td>4</td><td>确认单的单号用时间戳末 5 位，每输入一个字就变一次；报价单又用另一套编号，同一单两个号</td><td>生成一次单号存在本机，报价单和确认单共用</td><td>UI 测试断言两张单单号一致</td></tr></table></div>
+<div class=tw><table><tr><td>5</td><td>手机上「节假日上浮 %」的文字和输入框被拆到两行，下一个输入框看起来像属于上一个标签</td><td>每组「文字 + 输入框」绑在一起不拆开</td><td>重新截图确认</td></tr></table></div></section>
+<section id="verify" class="sec"><header class="sh"><span class="sn">10</span><h2>验证</h2></header><p>（待上线后填写）</p></section></main>
+<footer>对话 32 · 宠物服务透明报价夹板 · 代码 MIT · <a href="report.md">report.md</a> · <a href="https://github.com/wulinjun007/chat-32-pet-service-quote">GitHub</a></footer>
+<script src="assets/img-data.js"></script><script>document.querySelectorAll('img[data-img]').forEach(function(i){var s=(window.IMG||{})[i.dataset.img];if(s)i.src=s;});</script>
+<script src="data/seed.js"></script><script src="lib/core.js"></script><script src="app.js"></script>
+</body></html>
