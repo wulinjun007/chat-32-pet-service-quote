@@ -119,7 +119,37 @@ node t3_survey.mjs</code></pre>
 <div class=tw><table><tr><td>3</td><td>确认单里的勾选框跑到文字上方（通用的 .grid label 纵向排列规则压过了勾选项），看不出哪个框对应哪句话</td><td>勾选项单独设为横向排列</td><td>重新截图确认</td></tr></table></div>
 <div class=tw><table><tr><td>4</td><td>确认单的单号用时间戳末 5 位，每输入一个字就变一次；报价单又用另一套编号，同一单两个号</td><td>生成一次单号存在本机，报价单和确认单共用</td><td>UI 测试断言两张单单号一致</td></tr></table></div>
 <div class=tw><table><tr><td>5</td><td>手机上「节假日上浮 %」的文字和输入框被拆到两行，下一个输入框看起来像属于上一个标签</td><td>每组「文字 + 输入框」绑在一起不拆开</td><td>重新截图确认</td></tr></table></div></section>
-<section id="verify" class="sec"><header class="sh"><span class="sn">10</span><h2>验证</h2></header><p>（待上线后填写）</p></section></main>
+<section id="verify" class="sec"><header class="sh"><span class="sn">10</span><h2>验证</h2></header><p>验证时间：2026-12-22 17:37（上海时间）</p>
+<h3>自动化测试</h3>
+<div class=tw><table><tr><td>测试</td><td>结果</td></tr></table></div>
+<div class=tw><table><tr><td>核心计算 <code>node tests/core.test.js</code></td><td>23/23 通过</td></tr></table></div>
+<div class=tw><table><tr><td>界面 <code>node tests/ui.mjs</code>（本地 127.0.0.1:8952，12-17）</td><td>27/27 通过</td></tr></table></div>
+<div class=tw><table><tr><td>界面 <code>node tests/ui.mjs</code>（线上 GitHub Pages，12-22）</td><td>26/27；唯一未通过项是「无脚本报错」，原因是浏览器自动请求站点根目录的 https://wulinjun007.github.io/favicon.ico，该文件不存在（404）。页面自身引用的资源全部 200，其余 26 项全部通过</td></tr></table></div>
+<p>界面测试覆盖：两张 AI 图加载、10 个章节且最后一节为 verify、仓库表 10 行且评分卡按钮写 10 张、默认报价 230.00 与强制开结提示、节假日上浮 358.80、中大型犬与造型 685.00、空确认单差 4 项不能打印、填全可打印、手机号打码、报价单与确认单单号一致、拍照用途默认不勾、时间安排、纪念品、结算超报价约 10.9% 时先别收钱、刷新保留、采购评估、自检 8 条、标签键盘切换、axe WCAG A/AA 0 违规、390px 无横向溢出。</p>
+<h3>Top 3 试跑</h3>
+<div class=tw><table><tr><td>仓库</td><td>结果</td><td>证据</td></tr></table></div>
+<div class=tw><table><tr><td>dinerojs/dinero.js</td><td>实测通过</td><td>trials/t1_result.json：1.9.1，小计 289.70、合计 434.55、订金 130.37 / 尾款 304.18，与本站核心一致</td></tr></table></div>
+<div class=tw><table><tr><td>bpampuch/pdfmake</td><td>实测通过</td><td>trials/t2_result.json：0.3.16，生成 1 页 PDF，130,823 字节，中文字体内嵌</td></tr></table></div>
+<div class=tw><table><tr><td>surveyjs/survey-library</td><td>实测通过</td><td>trials/t3_result.json：survey-core 3.3.1，空表报 4 项、只勾 1 个不含项目仍报错、填全通过</td></tr></table></div>
+<h3>线上 HEAD 检查</h3>
+<div class=tw><table><tr><td>路径</td><td>状态</td></tr></table></div>
+<div class=tw><table><tr><td>/</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>report.md</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>app.js</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>lib/core.js</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>data/seed.js</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>assets/img-data.js</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>media/branches.svg</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>media/repos/01.svg</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>.nojekyll</td><td>200</td></tr></table></div>
+<div class=tw><table><tr><td>trials/VERIFY.md</td><td>200</td></tr></table></div>
+<h3>部署说明</h3>
+<ul>
+<li>提交：main 与 gh-pages 当前都是 f819780（2026-12-17 18:54 上海时间，「上线：对话 32 十项内容与交互工具」）；本页是下一次推送，加入线上验证结果。</li>
+<li>GitHub Pages 从 gh-pages 分支托管，没有使用 Actions；根目录有 .nojekyll。</li>
+<li>12-22 核对：本地 index.html、report.md、app.js 与线上内容的 SHA-256 一致。</li>
+<li>对话里的价格区间与说法没有独立核验，标注「来源：用户 Grok 对话，未独立核验」；默认价格取对话区间中值，为建议值。</li>
+</ul></section></main>
 <footer>对话 32 · 宠物服务透明报价夹板 · 代码 MIT · <a href="report.md">report.md</a> · <a href="https://github.com/wulinjun007/chat-32-pet-service-quote">GitHub</a></footer>
 <script src="assets/img-data.js"></script><script>document.querySelectorAll('img[data-img]').forEach(function(i){var s=(window.IMG||{})[i.dataset.img];if(s)i.src=s;});</script>
 <script src="data/seed.js"></script><script src="lib/core.js"></script><script src="app.js"></script>
